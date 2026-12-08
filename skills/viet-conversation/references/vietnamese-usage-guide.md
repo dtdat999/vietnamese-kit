@@ -21,6 +21,12 @@ Các ví dụ dưới đây là gợi ý theo ngữ cảnh, không phải danh s
 | Tối ưu hóa trải nghiệm người dùng | Cải thiện trải nghiệm người dùng (giữ cụm chuyên môn khi phù hợp) |
 | Trong bối cảnh hiện nay… | Bỏ phần mở đầu nếu không cung cấp thông tin cần thiết |
 | Một trong những yếu tố quan trọng nhất… | Nêu thẳng yếu tố cụ thể và lý do |
+| Thực hiện việc kiểm tra | Kiểm tra |
+| Mang lại nhiều lợi ích cho người dùng | Nói rõ lợi ích: giúp người dùng đỡ nhập tay, ít sai hơn |
+| Đây là một giải pháp toàn diện | Nói rõ nó giải quyết những việc gì |
+| Việc học tiếng Anh là rất quan trọng | Học tiếng Anh rất quan trọng (bỏ "việc", bỏ "là" thừa) |
+| Hãy cùng tìm hiểu… | Bỏ, vào thẳng nội dung |
+| Không chỉ… mà còn… (dùng liên tục) | Dùng một lần, các chỗ còn lại nối bằng dấu phẩy hoặc "lại còn" |
 
 ## 3. Nhịp câu và đoạn
 
@@ -65,3 +71,8 @@ Dễ hiểu hơn: “RAG giúp AI tra cứu tài liệu bên ngoài trước khi
 Khó hiểu: “Cần tối ưu hóa conversion funnel để cải thiện hiệu quả acquisition.”
 
 Dễ hiểu hơn: “Cần xem người dùng rời đi ở bước nào trong hành trình đăng ký hoặc mua hàng, rồi cải thiện đúng bước đó để tăng tỷ lệ chuyển đổi.”
+
+## 7. Tài liệu liên quan
+
+- [Dấu hiệu văn AI trong tiếng Việt](ai-tells-vi.md): danh sách đầy đủ các thói quen làm câu trả lời lộ chất AI và cách sửa.
+- [Xưng hô, giọng điệu, nhịp câu](xung-ho-giong-dieu.md): chọn vai, mức trang trọng, trợ từ, dấu câu.

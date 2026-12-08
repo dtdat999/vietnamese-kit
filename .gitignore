@@ -1,0 +1,12 @@
+# Bản đóng gói tạm (tạo lại khi cần phát hành)
+*.zip
+
+# Thư mục sao lưu do script cài đặt tạo ra
+*.backup-*/
+
+# File rác của hệ điều hành / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

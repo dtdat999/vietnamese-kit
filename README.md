@@ -5,10 +5,16 @@ Bộ cấu hình giúp Claude Code giao tiếp và diễn đạt bằng tiếng 
 ## Nội dung
 
 - `CLAUDE.md.snippet`: quy tắc nền ngắn để thêm vào `~/.claude/CLAUDE.md`. Đây là phần nên áp dụng thường xuyên.
-- `skills/viet-conversation/`: cải thiện cách Claude trả lời và trò chuyện bằng tiếng Việt.
-- `skills/explain-clearly/`: giải thích khái niệm khó theo cách dễ hiểu, có logic và ví dụ.
-- `skills/viet-writing/`: viết, biên tập nội dung tiếng Việt nhưng vẫn giữ đúng ý, dữ kiện và giọng điệu.
-- `evaluation/`: prompt kiểm thử để xem bộ quy tắc có cải thiện phản hồi thực tế không.
+- `skills/viet-conversation/`: giúp câu trả lời tiếng Việt nghe như người Việt viết, không như AI hay bản dịch.
+  - `references/ai-tells-vi.md`: danh sách các dấu hiệu "văn AI" trong tiếng Việt (câu mở/kết công thức, cụm sáo, khuôn ngữ pháp tiếng Anh, lỗi định dạng, giọng điệu) và cách sửa từng loại.
+  - `references/xung-ho-giong-dieu.md`: chọn cặp xưng hô, mức trang trọng, trợ từ cuối câu, nhịp câu, dấu câu theo chuẩn tiếng Việt.
+  - `references/vietnamese-usage-guide.md`: chọn từ, cụm văn dịch, bảng thuật ngữ.
+- `skills/explain-clearly/`: giải thích khái niệm khó theo cách dễ hiểu, có logic và ví dụ; kèm ví dụ ở nhiều lĩnh vực (công nghệ, marketing, tài chính, pháp lý).
+- `skills/viet-writing/`: viết, biên tập, dịch nội dung tiếng Việt theo từng thể loại.
+  - `references/before-after-library.md`: thư viện cặp "văn AI / văn người" cho trò chuyện, giải thích, email, tin nhắn, marketing, tuyển dụng, báo cáo, dịch thuật, chăm sóc khách hàng.
+  - `references/editing-checklist.md`: danh sách rà soát cuối.
+- `portable/`: bản rút gọn để dùng cho **các AI khác** (ChatGPT, Gemini, Copilot, Cursor, Codex…). Xem `portable/README.md`.
+- `evaluation/`: 11 prompt kiểm thử và cách đếm dấu hiệu văn AI để so sánh trước/sau.
 
 ## Cài đặt cá nhân trên Windows
 
@@ -34,6 +40,22 @@ Nếu không muốn cài toàn máy, có thể cài thủ công vào project:
 
 - Chép `CLAUDE.md.snippet` vào `CLAUDE.md` ở thư mục gốc project (hoặc gộp vào file sẵn có).
 - Chép các thư mục trong `skills/` vào `.claude/skills/` của project.
+
+## Cài đặt cho Claude Code trên macOS / Linux
+
+```bash
+./install-personal.sh
+```
+
+Script làm giống bản Windows ở trên: chép skill vào `~/.claude/skills/` (sao lưu bản cũ nếu có) và nối snippet vào `~/.claude/CLAUDE.md` một lần.
+
+## Dùng trên claude.ai
+
+Nén từng thư mục trong `skills/` thành file zip rồi tải lên ở Settings > Capabilities > Skills.
+
+## Dùng cho ChatGPT, Gemini và AI khác
+
+Xem `portable/README.md`: có bản dán vào Custom instructions của ChatGPT, bản system prompt cho Custom GPT, Gemini Gems, Claude Projects, và bản `AGENTS.md` cho các công cụ lập trình.
 
 ## Lưu ý về từ điển, sách và tài liệu
 

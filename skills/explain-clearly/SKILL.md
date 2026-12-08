@@ -27,6 +27,8 @@ Your goal is not merely to shorten an explanation. Help the reader build a corre
 - For numbers or formulas, define each variable and walk through one example.
 - If the question contains a misconception, correct it directly and explain the distinction without scolding.
 - Avoid giving a simplified explanation that becomes technically false.
+- Explain with verbs and concrete cases, not stacked abstract nouns ("cơ chế mà theo đó", "sự gia tăng của", "một cách liên tục"). If the definition sounds like a dictionary entry, rewrite it the way a good teacher would say it.
+- Do not open with "Đây là một khái niệm quan trọng" or close with a recap of what was just explained.
 
 ## Optional structure for a complex topic
 
